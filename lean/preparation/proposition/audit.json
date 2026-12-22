@@ -1,0 +1,25 @@
+{
+  "clauses": [
+    {
+      "boundary_cases": "For a path of two or more vertices there are exactly two leaves and both coordinates are the total length.",
+      "clause": "source-claim",
+      "conclusion": "The two-leaf span is the length of the unique path, and the all-leaf span is the sum over all graph edges since every edge separates two leaves.",
+      "definitions": "Deleting an edge disconnects two listed vertices precisely when that edge lies on their tree path; leafSet tests degree one.",
+      "dependencies": "The exact Mathlib target compiled at trust zero with Lean 4.35.0, warnings as errors, and Mathlib 56a005855ea17e0b0958f73ec801ae140b0a1679.",
+      "hypotheses": "The graph is a tree and the length of each actual edge is strictly positive. Degree two vertices are allowed.",
+      "nonvacuity": "An edge of length one with its two endpoints listed in either order satisfies every condition and gives both coordinates equal to one.",
+      "quantifiers": "The domain is every finite tree on a finite vertex set and every injective listing of its n leaves, with n at least two.",
+      "scope_and_credit": "Lin arXiv 2612.02091v1 page 3 states the identities, and Section 2.1 and Lemma 2.1(a) explain the relevant path and leaf separation identities. Both languages preserve them.",
+      "verdict": "matches"
+    }
+  ],
+  "disposition": "supported",
+  "omitted_source_clauses": [],
+  "proposal_digest": "880d724ebd9da97e871d830927db7fdc7dd21ca310e4c1f600b5c0ee9c62cc00",
+  "repository": "lean4human/L4H-20261222-050314-9698-SubtreeLengthSequenceFirstAndLastCoordinates",
+  "reviewer_operation": "site-review-_eschjNM1ZDHjWlAxTDOr3B8L72owgbzSemvClsxfpM",
+  "schema": "mathesis.paper-target-audit.v1",
+  "source_completeness_argument": "The domain is every finite tree on a finite vertex set and every injective listing of its n leaves, with n at least two. Deleting an edge disconnects two listed vertices precisely when that edge lies on their tree path; leafSet tests degree one. The graph is a tree and the length of each actual edge is strictly positive. Degree two vertices are allowed. The two-leaf span is the length of the unique path, and the all-leaf span is the sum over all graph edges since every edge separates two leaves. For a path of two or more vertices there are exactly two leaves and both coordinates are the total length. An edge of length one with its two endpoints listed in either order satisfies every condition and gives both coordinates equal to one. The exact Mathlib target compiled at trust zero with Lean 4.35.0, warnings as errors, and Mathlib 56a005855ea17e0b0958f73ec801ae140b0a1679. Lin arXiv 2612.02091v1 page 3 states the identities, and Section 2.1 and Lemma 2.1(a) explain the relevant path and leaf separation identities. Both languages preserve them.",
+  "source_digest": "224fcedfe48abfdda02d32b3128101841512a0a812ad8ed8696f824819206a9e",
+  "target_id": "proposition"
+}
