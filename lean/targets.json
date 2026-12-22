@@ -9,5 +9,33 @@
   "harness_revision": "1380b21ebd6fb5b4bdfead5e585487f932178f23",
   "repository": "lean4human/L4H-20261222-050314-9698-SubtreeLengthSequenceFirstAndLastCoordinates",
   "schema": "mathesis.paper-targets.v1",
-  "targets": {}
+  "targets": {
+    "proposition": {
+      "kind": "written-result",
+      "state": "preparing",
+      "target_digest": "4c887f06d766a9b5635fa0146e32cd85e11cd3790668051313a5a5471752e93c",
+      "source": {
+        "revision": "76f7d56d3017017bf4fcf3d746696ad33777a78d",
+        "path": "README.md",
+        "sha256": "224fcedfe48abfdda02d32b3128101841512a0a812ad8ed8696f824819206a9e",
+        "authors": [
+          "Fangyuan Lin"
+        ],
+        "locator": "Page 3, Section 1.1, note on the first and last coordinates after the definitions",
+        "prior_credit": "Fangyuan Lin makes this note in Section 1.1 of the selected edition. Section 2.1 of the edition describes the span of two leaves as their distance, and the proof of Lemma 2.1(a) observes that every edge separates two leaves. Steven N. Evans and Daniel Lanoue introduced the random length sequence in 2015."
+      },
+      "reading": {
+        "en": {
+          "statement": "Let $T$ be a finite tree with positive edge lengths and $n\\ge 2$ leaves. For every order $Y_1,\\dots,Y_n$ of its leaves, $W_2$ is the distance between $Y_1$ and $Y_2$, and $W_n$ is the total length of $T$.",
+          "title": "First and last coordinates of the random subtree length sequence",
+          "value": "The two identities tie the length sequence to the distances between leaves and to the total length of the tree, the first quantities the reconstruction arguments of the edition read from the law."
+        },
+        "zh": {
+          "statement": "设 $T$ 是边长为正、有 $n\\ge 2$ 片叶子的有限树。对其叶子的任一排列 $Y_1,\\dots,Y_n$，$W_2$ 等于 $Y_1$ 与 $Y_2$ 之间的距离，$W_n$ 等于 $T$ 的总长度。",
+          "title": "随机子树长度序列的首末坐标",
+          "value": "这两个等式把长度序列与叶子之间的距离以及树的总长度联系起来，它们是本版重构论证最先从分布中读出的量。"
+        }
+      }
+    }
+  }
 }
