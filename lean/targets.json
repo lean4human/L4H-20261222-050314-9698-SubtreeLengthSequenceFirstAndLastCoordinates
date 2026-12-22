@@ -12,18 +12,6 @@
   "targets": {
     "proposition": {
       "kind": "written-result",
-      "state": "preparing",
-      "target_digest": "4c887f06d766a9b5635fa0146e32cd85e11cd3790668051313a5a5471752e93c",
-      "source": {
-        "revision": "76f7d56d3017017bf4fcf3d746696ad33777a78d",
-        "path": "README.md",
-        "sha256": "224fcedfe48abfdda02d32b3128101841512a0a812ad8ed8696f824819206a9e",
-        "authors": [
-          "Fangyuan Lin"
-        ],
-        "locator": "Page 3, Section 1.1, note on the first and last coordinates after the definitions",
-        "prior_credit": "Fangyuan Lin makes this note in Section 1.1 of the selected edition. Section 2.1 of the edition describes the span of two leaves as their distance, and the proof of Lemma 2.1(a) observes that every edge separates two leaves. Steven N. Evans and Daniel Lanoue introduced the random length sequence in 2015."
-      },
       "reading": {
         "en": {
           "statement": "Let $T$ be a finite tree with positive edge lengths and $n\\ge 2$ leaves. For every order $Y_1,\\dots,Y_n$ of its leaves, $W_2$ is the distance between $Y_1$ and $Y_2$, and $W_n$ is the total length of $T$.",
@@ -35,7 +23,43 @@
           "title": "随机子树长度序列的首末坐标",
           "value": "这两个等式把长度序列与叶子之间的距离以及树的总长度联系起来，它们是本版重构论证最先从分布中读出的量。"
         }
-      }
+      },
+      "review": {
+        "boundary_cases": "For a tree with exactly two leaves, which is a path, both identities say that W 2 equals the total length. Vertices of degree two are allowed, since the note comes before the restriction to reduced trees.",
+        "correspondence": {
+          "conclusion": "The span length of the first two listed leaves equals the length of every path between them, and the span length of all leaves equals the sum of all edge lengths.",
+          "correspondence": "The distance between the first two leaves is the sum of the lengths of the edges of a path between them; the target asserts this for every such path, and the path in a tree is unique. The total length of the tree is the sum of len over all edges.",
+          "definitions": "spanAfter G len f k is the span length of the first k listed leaves, where spanLength adds len over the edges whose deletion leaves two vertices of the set unreachable from each other. leafListings G are the injective maps from Fin n to the leaves, where n is the number of leaves.",
+          "hypotheses": "G is a finite tree with positive edge lengths and at least two leaves, and f lists its leaves in some order.",
+          "reviewer": "site-review-_eschjNM1ZDHjWlAxTDOr3B8L72owgbzSemvClsxfpM",
+          "scope": "All finite trees with positive edge lengths and at least two leaves, with or without vertices of degree two.",
+          "source_statement": "Page 3, Section 1.1, note on the first and last coordinates after the definitions: W_2 is then the distance between the first two leaves, and W_n is the total length of the tree"
+        },
+        "dependencies": "Mathlib with file-scope definitions of leaves, span lengths, leaf listings, length records and the length law of a tree on a finite vertex set, reduced weighted trees, isomorphisms of weighted trees, the subdivision of an edge and the tree of Example 1.1.",
+        "domains": "Trees on the vertex set Fin m with real edge lengths; listings are injective maps from Fin n to the leaves.",
+        "evidence": {
+          "audit_sha256": "0205bfce7fbe55d4220ed2425dcb42b2225063f5c736dbcfd4bb7db6dd59bb8f",
+          "owner_pull_request": 1,
+          "proposal_sha256": "880d724ebd9da97e871d830927db7fdc7dd21ca310e4c1f600b5c0ee9c62cc00"
+        },
+        "nonvacuity": "Every finite tree with positive edge lengths and at least two leaves, for example a single edge of length one, satisfies the hypotheses, and such a tree has at least one listing of its leaves.",
+        "preparer": "site-publication-76f7d56d3017017bf4fcf3d746696ad33777a78d",
+        "reviewer": "site-review-_eschjNM1ZDHjWlAxTDOr3B8L72owgbzSemvClsxfpM",
+        "source_sha256": "224fcedfe48abfdda02d32b3128101841512a0a812ad8ed8696f824819206a9e",
+        "target_digest": "4c887f06d766a9b5635fa0146e32cd85e11cd3790668051313a5a5471752e93c"
+      },
+      "source": {
+        "authors": [
+          "Fangyuan Lin"
+        ],
+        "locator": "Page 3, Section 1.1, note on the first and last coordinates after the definitions",
+        "path": "README.md",
+        "prior_credit": "Fangyuan Lin makes this note in Section 1.1 of the selected edition. Section 2.1 of the edition describes the span of two leaves as their distance, and the proof of Lemma 2.1(a) observes that every edge separates two leaves. Steven N. Evans and Daniel Lanoue introduced the random length sequence in 2015.",
+        "revision": "76f7d56d3017017bf4fcf3d746696ad33777a78d",
+        "sha256": "224fcedfe48abfdda02d32b3128101841512a0a812ad8ed8696f824819206a9e"
+      },
+      "state": "ready",
+      "target_digest": "4c887f06d766a9b5635fa0146e32cd85e11cd3790668051313a5a5471752e93c"
     }
   }
 }
